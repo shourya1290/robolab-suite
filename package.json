@@ -1,0 +1,40 @@
+{
+  "name": "hermes-robosim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hermes RoboSim — Unified 3-Engine WebGL & Canvas Robotics Simulation Suite",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=@robosim/hub run dev",
+    "dev:hub": "npm --workspace=@robosim/hub run dev",
+    "dev:slam": "npm --workspace=@robosim/slam run dev",
+    "dev:nexus": "npm --workspace=@robosim/nexus run dev",
+    "dev:hive": "npm --workspace=@robosim/hive run dev",
+    "build": "vite build --config vite.suite.config.ts",
+    "preview": "vite preview --config vite.suite.config.ts --port 4173",
+    "test": "vitest run",
+    "test:unit": "vitest run",
+    "test:e2e": "playwright test",
+    "typecheck": "tsc --noEmit -p packages/core-math/tsconfig.json && tsc --noEmit -p packages/algorithms/tsconfig.json && tsc --noEmit -p packages/ui-kit/tsconfig.json && tsc --noEmit -p apps/hub/tsconfig.json && tsc --noEmit -p apps/slam/tsconfig.json && tsc --noEmit -p apps/nexus/tsconfig.json && tsc --noEmit -p apps/hive/tsconfig.json"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/three": "^0.172.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "paths": {
+      "@robosim/core-math": ["../../packages/core-math/src/index.ts"],
+      "@robosim/algorithms": ["../../packages/algorithms/src/index.ts"],
+      "@robosim/ui-kit": ["../../packages/ui-kit/src/index.ts"]
+    }
+  },
+  "include": ["src"]
+}
